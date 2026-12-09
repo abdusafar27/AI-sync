@@ -40,9 +40,9 @@ Matnda ilgari surilgan fikrga qoʻshilaman: raqamli texnologiyalardan foydalanis
 ## Gemini ko'rigi va davomi (3-qadam)
 
 ### Ko'rib chiqish xulosasi
-Yuqoridagi tahlil 11-sinf ona tili (2-BSB) topshirig'i uchun mantig'an izchil va mavzuga mos yozilgan. Quyidagi ikki jihatni yanada kuchaytirish mumkin:
-1. **3-bo'lim ("Gapni ifodali qayta tuzish"):** Gapni faqat bitta variant emas, balki ma'no ko'chishi yoki inversiya/sifatdosh oboroti yordamida **2 xil ifodali variant** ko'rinishida berish ballni oshiradi.
-2. **5-bo'lim ("Matndagi qarashlarga munosabat"):** Jorj Oruellning *«1984»* romanidagi *Newspeak* («Yangi til») g'oyasi qisqa izohlansa, dalil yanada aniqroq chiqadi.
+Yuqoridagi tahlil 11-sinf ona tili (2-BSB) topshirig'iga mos. Tekshiruvda bitta tuzatish kerak bo'ldi:
+1. **3-band bo'yicha:** topshiriq mazmunni saqlab, ifodali vosita bilan gapni qayta tuzishni so'raydi; bitta javob yetarli. Ikki qo'shimcha variant berish ballni oshiradi degan xulosa baholash mezonida ko'rsatilmagan, shuning uchun buni kafolat sifatida aytmaslik kerak. Quyidagi A va B variantlar faqat tanlash uchun qo'shimcha namunalardir.
+2. **5-band bo'yicha:** «1984»dagi “Yangi til” g'oyasini eslatish mumkin, lekin javobda matnda berilgan dalilning o'zi allaqachon yetarli.
 
 ### Davomi: BSB uchun qo'shimcha tayyor javoblar
 
@@ -57,3 +57,10 @@ Til — tafakkurni shakllantiruvchi va madaniyatni saqlovchi asosiy vosita. Texn
 - `notes.md` yaratildi.
 - 11-sinf Ona tili (2-BSB) matn tahlili qo'shildi.
 - 3-qadam: Gemini tomonidan ko'rib chiqildi va BSB uchun qo'shimcha variantlar hamda xulosa qo'shildi.
+
+
+## Gemini ulanishi va sinov qaydi
+- Gemini toolkit Composio'da faol, lekin bu **instant account**; mavjud ruxsatlar orasida matn generatsiyasi (`GEMINI_GENERATE_CONTENT`) yo'q. Shu sababli oddiy Gemini chat/generatsiya endpointini bu ulanish orqali sinab bo'lmadi.
+- Ruxsat etilgan **Decision API** bilan ikki qisqa tekshiruv o'tkazildi. Birinchi sinovda kirish matniga savol ko'rinishidagi ko'rsatma qo'shilib, “salom” so'zi bor-yo'qligi so'raldi; model noto'g'ri ravishda “yo'q” ehtimolini yuqori qaytardi. Muammo sinov matnida ko'rsatma va tekshiriladigan matn aralashib ketgani, hamda Decision API semantik tasniflash uchun mo'ljallanganida: u aniq belgilarni qidirish vositasi emas.
+- Tuzatish: literal so'zni tekshirishni Gemini'ga topshirmaslik; aniq matn qidiruvi ishlatish. Nazorat sifatida faqat `salom` matni berilgan sodda sinov o'tdi: Gemini “ha” javobini 0.95 ishonch bilan qaytardi.
+- Demak, Gemini ulanishi ishlayapti, ammo bu sinov faqat Decision API'ni tasdiqlaydi; oddiy matn generatsiyasi mavjud instant ruxsatlarda yo'q.
